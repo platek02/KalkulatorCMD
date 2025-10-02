@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KalkulatorKonsolowy", "KalkulatorKonsolowy\KalkulatorKonsolowy.csproj", "{E157FA92-5FFD-40A9-A8F2-07260049F0BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E157FA92-5FFD-40A9-A8F2-07260049F0BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E157FA92-5FFD-40A9-A8F2-07260049F0BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E157FA92-5FFD-40A9-A8F2-07260049F0BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E157FA92-5FFD-40A9-A8F2-07260049F0BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {60966440-E2E1-4472-9FA3-FB1E0F9A9583}
+	EndGlobalSection
+EndGlobal
